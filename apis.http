@@ -1,0 +1,51 @@
+### Get root message
+GET http://localhost:3000/
+
+###
+
+### Get about page
+GET http://localhost:3000/about
+
+###
+
+### Get message
+GET http://localhost:3000/message
+
+###
+
+### Post message
+POST http://localhost:3000/message
+Content-Type: application/json
+
+{
+  "name": "Festus Adekunle",
+  "message": "Good to meet you!"
+}
+
+###
+
+### Get all products
+GET http://localhost:3000/products
+
+###
+
+### Get special products
+GET http://localhost:3000/products/special
+
+###
+
+### Get product by ID
+GET http://localhost:3000/products/1
+
+###
+
+### Create a new product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+  "name": "New Product",
+  "price": 500
+}
+
+###
